@@ -8,7 +8,7 @@ A 3–5 minute 16:9 Hindi explainer video (with compact English subtitles) built
 
 ## Workflow Status
 - [x] **Step 1:** Research & Storyline (`docs/01_storyline.md`)
-- [ ] **Step 2:** Image, Article & Video Clip Scouting (`assets/manifest.json`, `scripts/fetch_assets.py`, `docs/credits.md`)
+- [x] **Step 2:** Image, Article & Video Clip Scouting (`assets/manifest.json`, `scripts/fetch_assets.py`, `docs/credits.md`)
 - [ ] **Step 3:** Visual Format & Animation Brainstorm mapped to `three-five-studio-bank` (`docs/03_visual_plan.md`, `docs/03_storyboard.json`)
 - [ ] **Step 4:** Voiceover, Lyria Music, SFX & 30fps Remotion v4 Project Build
 

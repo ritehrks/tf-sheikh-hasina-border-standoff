@@ -1,0 +1,271 @@
+{
+  "project": "tf-sheikh-hasina-border-standoff",
+  "generatedAt": "2026-12-29",
+  "targetMaxImageWidth": 1920,
+  "targetVideoFps": 30,
+  "photos": [
+    {
+      "id": "hasina_portrait_2024",
+      "filename": "hasina_portrait_2024.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Sheikh_Hasina_Addresses_Awami_League_Leaders_Ganabhaban_2024-05-17_%28cropped%29.jpg",
+      "sourceResolution": "1149x1288",
+      "license": "Public Domain (PID Bangladesh)",
+      "credit": "Press Information Department, Bangladesh (2024)",
+      "beats": [2, 8, 14]
+    },
+    {
+      "id": "modi_hasina_2024",
+      "filename": "modi_hasina_2024.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Prime_Minister_Narendra_Modi_and_the_Prime_Minister_of_Bangladesh%2C_Smt._Sheikh_Hasina_arrived_at_Hyderabad_House%2C_in_New_Delhi_on_June_22%2C_2024.jpg",
+      "sourceResolution": "2200x1767",
+      "license": "GODL-India (PMO India)",
+      "credit": "Prime Minister's Office, India (June 2024)",
+      "beats": [3, 30]
+    },
+    {
+      "id": "petrapole_bsf_2025",
+      "filename": "petrapole_bsf_2025.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Indian_BSF_at_Petrapole_Border.jpg",
+      "sourceResolution": "4080x1836",
+      "license": "CC BY-SA 4.0",
+      "credit": "Abdul Salam Haldar / Wikimedia Commons (2025)",
+      "beats": [1, 5, 7]
+    },
+    {
+      "id": "petrapole_checkpost",
+      "filename": "petrapole_checkpost.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/The_entrance_and_exit_of_the_check-in_counter_at_the_Petrapole_checkpost_1_WP_2020-02-21_09_50_57.jpg",
+      "sourceResolution": "2592x1456",
+      "license": "CC BY-SA 4.0",
+      "credit": "Wikimedia Commons (2020)",
+      "beats": [5, 17]
+    },
+    {
+      "id": "petrapole_trucks_queue",
+      "filename": "petrapole_trucks_queue.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Immigration_Check_Queue_-_Jessore_Road_-_Petrapole_-_North_24_Parganas_2015-05-29_1325.JPG",
+      "sourceResolution": "6016x4000",
+      "license": "CC BY 3.0",
+      "credit": "Biswarup Ganguly / Wikimedia Commons",
+      "beats": [4, 24, 25]
+    },
+    {
+      "id": "dhaka_student_uprising_2024",
+      "filename": "dhaka_student_uprising_2024.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/1.Bangladesh_quota_reform_movement_2024.jpg",
+      "sourceResolution": "3888x2592",
+      "license": "CC BY-SA 4.0",
+      "credit": "Rayhan9d / Wikimedia Commons (July 2024)",
+      "beats": [10, 11]
+    },
+    {
+      "id": "aug5_pmo_crowd_2024",
+      "filename": "aug5_pmo_crowd_2024.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/People_cheering_in_front_of_the_Prime_Minister%27s_Office_after_Sheikh_Hasina%27s_resignation.jpg",
+      "sourceResolution": "4000x3000",
+      "license": "CC BY-SA 4.0",
+      "credit": "Md Joni Hossain / Wikimedia Commons (Aug 2024)",
+      "beats": [10]
+    },
+    {
+      "id": "ict_dhaka_gate",
+      "filename": "ict_dhaka_gate.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Old_High_Court_Gate%2C_Dhaka.jpg",
+      "sourceResolution": "6000x4000",
+      "license": "CC BY-SA 4.0",
+      "credit": "Wasiul Bahar / Wikimedia Commons (2023)",
+      "beats": [12, 13]
+    },
+    {
+      "id": "tarique_rahman_2026",
+      "filename": "tarique_rahman_2026.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tarique_Rahman_presiding_over_meeting_on_road_and_highway_sector_projects_at_the_Secretariat_2026-12-21.jpg",
+      "sourceResolution": "1800x1035",
+      "license": "Public Domain (PID Bangladesh)",
+      "credit": "Press Information Department, Bangladesh (Dec 2026)",
+      "beats": [16, 18, 27]
+    },
+    {
+      "id": "jatiya_sangsad_dhaka",
+      "filename": "jatiya_sangsad_dhaka.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Jatiyo_Sangsad_Bhaban_or_National_Parliament_House.jpg",
+      "sourceResolution": "4831x3200",
+      "license": "CC BY-SA 4.0",
+      "credit": "Mohosin.a94 / Wikimedia Commons",
+      "beats": [16, 19]
+    },
+    {
+      "id": "randhir_jaiswal_mea",
+      "filename": "randhir_jaiswal_mea.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Randhir_Jaiswal_Indian_Foreign_Service_Diplomat.jpg",
+      "sourceResolution": "1920x1280",
+      "license": "GODL-India (MEA / GoI)",
+      "credit": "Government of India / Wikimedia Commons",
+      "beats": [20]
+    },
+    {
+      "id": "south_block_delhi",
+      "filename": "south_block_delhi.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/North_%26_South_Block%2C_New_Delhi_%2829473966070%29.jpg",
+      "sourceResolution": "3456x1944",
+      "license": "CC BY 2.0",
+      "credit": "Ankur Panchbudhe / Wikimedia Commons",
+      "beats": [21, 22, 26]
+    },
+    {
+      "id": "bgb_personnel_2026",
+      "filename": "bgb_personnel_2026.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Border_Guard_Bangladesh_-_BGB.jpg",
+      "sourceResolution": "6720x4480",
+      "license": "CC BY-SA 4.0",
+      "credit": "Jubair1985 / Wikimedia Commons (Feb 2026)",
+      "beats": [6]
+    },
+    {
+      "id": "india_bangladesh_fence",
+      "filename": "india_bangladesh_fence.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Indo_Bangladesh_Border%2C_Dakshin_Denajpur.jpg",
+      "sourceResolution": "2592x1936",
+      "license": "CC BY-SA 4.0",
+      "credit": "Arupparia / Wikimedia Commons",
+      "beats": [28, 31]
+    },
+    {
+      "id": "farakka_barrage_ganga",
+      "filename": "farakka_barrage_ganga.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Highway_on_Farakka_Barrage%2C_a_barrage_in_Farakka%2C_West_Bengal_01.jpg",
+      "sourceResolution": "4128x3096",
+      "license": "CC BY-SA 4.0",
+      "credit": "Pinakpani / Wikimedia Commons (2020)",
+      "beats": [29]
+    },
+    {
+      "id": "j10ce_fighter_jet",
+      "filename": "j10ce_fighter_jet.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/J-10CE_for_Pakistan_air_force_in_Zhuhai_airshow_2024.jpg",
+      "sourceResolution": "7197x4777",
+      "license": "CC0",
+      "credit": "Z3144228 / Wikimedia Commons (2024)",
+      "beats": [29]
+    }
+  ],
+  "videos": [
+    {
+      "id": "hasina_petrapole_speech",
+      "filename": "hasina_petrapole_speech.mp4",
+      "url": "https://www.youtube.com/watch?v=guPZ5wqHjh4",
+      "title": "They cannot stop me: Sheikh Hasina vows Bangladesh return | Full speech",
+      "channel": "The Hindu",
+      "uploadDate": "2026-12-28",
+      "startSec": 10,
+      "endSec": 17,
+      "audioMode": "muted",
+      "credit": "Source: The Hindu, Dec 2026",
+      "beats": [8]
+    },
+    {
+      "id": "petrapole_zero_point_barricades",
+      "filename": "petrapole_zero_point_barricades.mp4",
+      "url": "https://www.youtube.com/watch?v=paE4I-ExRzI",
+      "title": "Trucks & Barricades Block Zero Point as Bangladesh Seals Border Ahead of Sheikh Hasina's Return Bid",
+      "channel": "ANI News",
+      "uploadDate": "2026-12-28",
+      "startSec": 5,
+      "endSec": 12,
+      "audioMode": "muted",
+      "credit": "Source: ANI News, Dec 2026",
+      "beats": [6, 7]
+    },
+    {
+      "id": "ict_verdict_dhaka_2025",
+      "filename": "ict_verdict_dhaka_2025.mp4",
+      "url": "https://www.youtube.com/watch?v=7FmC2ofMrAI",
+      "title": "Bangladesh's ousted PM Sheikh Hasina sentenced to death for student uprising crackdown",
+      "channel": "AP Archive",
+      "uploadDate": "2025-11-22",
+      "startSec": 12,
+      "endSec": 19,
+      "audioMode": "muted",
+      "credit": "Source: AP Archive, Nov 2025",
+      "beats": [12]
+    },
+    {
+      "id": "mea_jaiswal_briefing",
+      "filename": "mea_jaiswal_briefing.mp4",
+      "url": "https://www.youtube.com/watch?v=ba1jQMbzOQ0",
+      "title": "MEA Takes Questions On Bangladesh Unrest | Sheikh Hasina's Extradition Is A Legal Matter: MEA",
+      "channel": "India Today Global",
+      "uploadDate": "2026-12-22",
+      "startSec": 8,
+      "endSec": 15,
+      "audioMode": "muted",
+      "credit": "Source: India Today Global / MEA, Dec 2026",
+      "beats": [20]
+    },
+    {
+      "id": "wion_bangladesh_j10ce",
+      "filename": "wion_bangladesh_j10ce.mp4",
+      "url": "https://www.youtube.com/watch?v=rmG6Uc2HeC4",
+      "title": "Chinese Fighters on Both Sides of India? What Bangladesh's J-10CE Deal Changes | WION Defence Pulse",
+      "channel": "WION",
+      "uploadDate": "2026-12-24",
+      "startSec": 6,
+      "endSec": 12,
+      "audioMode": "muted",
+      "credit": "Source: WION, Dec 2026",
+      "beats": [29]
+    }
+  ],
+  "articles": [
+    {
+      "id": "daily_star_petrapole",
+      "outlet": "The Daily Star",
+      "date": "28 December 2026",
+      "headline": "Hasina's Petrapole appearance: The facts and the claims",
+      "excerpt": "On Monday, Sheikh Hasina made her first public appearance in 28 months, arriving at the Petrapole border in India. Her return bid ended at the zero line, without setting foot on Bangladeshi soil.",
+      "highlightPhrase": "ended at the zero line, without setting foot on Bangladeshi soil",
+      "url": "https://www.thedailystar.net/news/world/south-asia/news/hasinas-petrapole-appearance-the-facts-and-the-claims-4372081",
+      "beats": [5, 9]
+    },
+    {
+      "id": "ohchr_verdict_2025",
+      "outlet": "UN OHCHR",
+      "date": "17 November 2025",
+      "headline": "Bangladesh: Hasina verdict is important moment for victims",
+      "excerpt": "An important moment for victims of the grave violations... Accountability proceedings must unquestionably meet international standards of due process and fair trial. We also regret the imposition of the death penalty.",
+      "highlightPhrase": "international standards of due process and fair trial",
+      "url": "https://www.ohchr.org/en/press-releases/2025/11/bangladesh-hasina-verdict-important-moment-victims",
+      "beats": [15]
+    },
+    {
+      "id": "tbs_extradition_only",
+      "outlet": "The Business Standard",
+      "date": "27 December 2026",
+      "headline": "Dhaka rules out alternative; says Hasina, others must return through extradition treaty",
+      "excerpt": "State Minister for Foreign Affairs Shama Obaed Islam said Hasina and other convicts must come through the legal process under the extradition treaty that Bangladesh has with India.",
+      "highlightPhrase": "must come through the legal process under the extradition treaty",
+      "url": "https://www.tbsnews.net/bangladesh/dhaka-rules-out-alternative-says-hasina-others-must-return-through-extradition-treaty",
+      "beats": [18]
+    },
+    {
+      "id": "daily_jagran_trade_halt",
+      "outlet": "The Daily Jagran",
+      "date": "28 December 2026",
+      "headline": "Over 800 trucks stranded, ₹178 crore business affected at Petrapole–Benapole border",
+      "excerpt": "With Benapole clearing agents suspending work amid border tensions, over 800 cargo trucks stalled at Petrapole ICP, disrupting daily trade averaging ₹89 crore.",
+      "highlightPhrase": "over 800 cargo trucks stalled at Petrapole ICP",
+      "url": "https://www.thedailyjagran.com/india/news/sheikh-hasinas-return-bid-disrupts-india-bangladesh-border-trade-over-800-trucks-stranded-business-rs-178-crore-affected-10341615",
+      "beats": [24]
+    },
+    {
+      "id": "mea_advisory_dec28",
+      "outlet": "Ministry of External Affairs, India",
+      "date": "28 December 2026",
+      "headline": "Advisory for Indians in Bangladesh",
+      "excerpt": "All Indian nationals, including students, are advised to exercise utmost caution, restrict their movements and avoid areas where protests or demonstrations are taking place.",
+      "highlightPhrase": "exercise utmost caution, restrict their movements",
+      "url": "https://www.mea.gov.in/advisories-details?80",
+      "beats": [26]
+    }
+  ]
+}
