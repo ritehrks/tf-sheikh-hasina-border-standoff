@@ -1,0 +1,8 @@
+node_modules/
+out/
+.tmp_assets/
+public/assets/images/*
+public/assets/videos/*
+!public/assets/images/.gitkeep
+!public/assets/videos/.gitkeep
+.DS_Store
